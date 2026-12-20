@@ -1,28 +1,28 @@
 <h1 align="center">Legacy Pocket · Android</h1>
 
 <p align="center">
-  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk"><img src="android.svg" width="342" alt="Скачать Legacy Pocket 1.1.0 Test 2 для Android"></a><br>
-  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk"><strong>Скачать APK · 2,26 МБ</strong></a> · <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases">Все версии</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat">Версия для ПК</a>
+  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test3/Legacy-Pocket-1.1.0-test3.apk"><img src="android.svg" width="342" alt="Скачать Legacy Pocket 1.1.0 Test 3 для Android"></a><br>
+  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test3/Legacy-Pocket-1.1.0-test3.apk"><strong>Скачать APK · 2,27 МБ</strong></a> · <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases">Все версии</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat">Версия для ПК</a>
 </p>
 
 **Android 8.0 и новее** · Русский интерфейс · Плавающее меню без ПК
 
-## 🐰 Плавающее меню · Test 2
+## 🐰 Test 3 · Поиск по образцу
 
-**[Скачать APK для Android 8.0+](https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk)**
+**[Скачать APK](https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test3/Legacy-Pocket-1.1.0-test3.apk)** · Поиск для Android 14+ · Список предметов для Android 8+
 
-1. Установите APK поверх Test 1. В Legacy Pocket нажмите **Показать зайца**.
-2. Разрешите Legacy Pocket показывать окна поверх других приложений. Вернитесь и снова нажмите **Показать зайца**.
-3. Нажмите **Открыть GNMP**. Коснитесь зайца, выберите маршрут и отмечайте найденные предметы. Счётчик и отметки сохраняются отдельно для каждого маршрута.
-
-Зайца и панель можно перемещать пальцем. **−** сворачивает панель. **×** или **Убрать зайца** в Legacy Pocket закрывает её. До закрытия заяц виден и вне игры. Для обычного запуска GNMP разрешение на показ окон не требуется.
+1. Установите поверх Test 2. Разрешите показ поверх приложений через **Показать зайца**.
+2. Запустите игру через GNMP. Вернитесь в Legacy Pocket и нажмите **Поиск по образцу · тест → Выбрать окно**.
+3. В системном диалоге выберите только окно игры. Вернитесь в игру в полноэкранном режиме.
+4. Наведите центр экрана на хорошо освещённую цель. Нажмите **Предмет** или **Сущность** и на мгновение задержите камеру. Для каждого типа хранится один образец. Похожие фрагменты выделяются мятной или коралловой рамкой.
+5. Долгое нажатие удаляет образец. **×** на панели поиска завершает показ окна и очищает образцы.
 
 > [!IMPORTANT]
-> Это ручной список для четырёх маршрутов. Автоматическая подсветка ESP в GNMP пока недоступна. Плавающее меню ещё не проверено на телефоне.
+> Это экспериментальный поиск похожих участков видимого кадра. Цели за стеной и игровые координаты недоступны. Возможны пропуски и ложные совпадения, особенно при поворотах камеры. Кадры обрабатываются локально без записи и отправки. При выборе всего экрана в обработку попадут другие приложения.
 
-Обновлена проверка файлов загрузчика. На ПК прошли 18 проверок профилей и 10 проверок диагностики и упаковки. Подпись APK проверена.
+Прошли 37 проверок на ПК, включая синтетические кадры. Работу на телефоне в GNMP пока не проверяли.
 
-**SHA-256** `6102b33388baeb97dc0ece4f12cdec5a7ca534566e718a00099bd4ed119cb3ce`
+**SHA-256** `552664956dcfa730db262fc9f8dfff947f305f55874087db03d9146d6b60acb7`
 
 ## 💾 Профили
 
@@ -33,7 +33,7 @@
 <details>
 <summary><strong>Какой файл скачать с телефона?</strong></summary>
 
-Нажмите кнопку сверху или выберите **Legacy-Pocket-1.1.0-test2.apk** в разделе Assets. Архивы Source code содержат только эту страницу и изображение кнопки.
+Нажмите кнопку сверху или выберите **Legacy-Pocket-1.1.0-test3.apk** в разделе Assets. Архивы Source code содержат только эту страницу и изображение кнопки.
 
 </details>
 
