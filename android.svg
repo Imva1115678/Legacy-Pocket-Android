@@ -20,7 +20,7 @@
     <text x="77" y="33" font-weight="700" font-size="20">Скачать APK</text>
     <text x="78" y="53" font-size="13">Android 8.0+ · 1.1.0</text>
     <rect x="235" y="21" width="75" height="30" rx="15" fill="#143354"/>
-    <text x="272.5" y="41" fill="#d4eeff" text-anchor="middle" font-weight="700" font-size="14">Test 3</text>
+    <text x="272.5" y="41" fill="#d4eeff" text-anchor="middle" font-weight="700" font-size="14">Test 4</text>
   </g>
   <path d="M342 22V42M334 34L342 42L350 34M330 45V49H354V45" fill="none" stroke="#0f3029" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
