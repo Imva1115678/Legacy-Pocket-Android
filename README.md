@@ -1,44 +1,39 @@
 <h1 align="center">Legacy Pocket · Android</h1>
 
 <p align="center">
-  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test1/Legacy-Pocket-1.1.0-test1.apk"><img src="android.svg" width="342" alt="Скачать Legacy Pocket 1.1.0 Test 1 для Android"></a><br>
-  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test1/Legacy-Pocket-1.1.0-test1.apk"><strong>Скачать APK · 2,25 МБ</strong></a> · <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases">Все версии</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat">Версия для ПК</a>
+  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk"><img src="android.svg" width="342" alt="Скачать Legacy Pocket 1.1.0 Test 2 для Android"></a><br>
+  <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk"><strong>Скачать APK · 2,26 МБ</strong></a> · <a href="https://github.com/Imva1115678/Legacy-Pocket-Android/releases">Все версии</a> · <a href="https://github.com/Imva1115678/Granny-Legacy-Cheat">Версия для ПК</a>
 </p>
 
-**Android 8.0 и новее** · Русский интерфейс · Проверка GNMP и перенос профилей без ПК
+**Android 8.0 и новее** · Русский интерфейс · Плавающее меню без ПК
 
-## 📱 Проверка на телефоне
+## 🐰 Плавающее меню · Test 2
 
-1. Установите APK. Версию 1.0.0 можно обновить поверх существующей установки.
-2. Откройте **Legacy Pocket → Проверить GNMP**.
-3. Посмотрите версию Android, сведения о лаунчере и игре, поддержку ARM64 и признаки загрузчика. Кнопка **Копировать** сохраняет отчёт в буфер обмена.
+**[Скачать APK для Android 8.0+](https://github.com/Imva1115678/Legacy-Pocket-Android/releases/download/v1.1.0-test2/Legacy-Pocket-1.1.0-test2.apk)**
 
-Приложение проверяет данные локально. Подключать телефон к ПК не требуется. GNMP Launcher и игра устанавливаются отдельно.
+1. Установите APK поверх Test 1. В Legacy Pocket нажмите **Показать зайца**.
+2. Разрешите Legacy Pocket показывать окна поверх других приложений. Вернитесь и снова нажмите **Показать зайца**.
+3. Нажмите **Открыть GNMP**. Коснитесь зайца, выберите маршрут и отмечайте найденные предметы. Счётчик и отметки сохраняются отдельно для каждого маршрута.
+
+Зайца и панель можно перемещать пальцем. **−** сворачивает панель. **×** или **Убрать зайца** в Legacy Pocket закрывает её. До закрытия заяц виден и вне игры. Для обычного запуска GNMP разрешение на показ окон не требуется.
 
 > [!IMPORTANT]
-> Это тестовая версия. В APK есть экспериментальный модуль с сенсорным меню и кодом ESP. Для него нужен совместимый загрузчик в самой игре. Legacy Pocket не меняет GNMP и не устанавливает загрузчик. Запуск меню и ESP в GNMP на телефоне пока не подтверждён.
+> Это ручной список для четырёх маршрутов. Автоматическая подсветка ESP в GNMP пока недоступна. Плавающее меню ещё не проверено на телефоне.
+
+Обновлена проверка файлов загрузчика. На ПК прошли 18 проверок профилей и 10 проверок диагностики и упаковки. Подпись APK проверена.
+
+**SHA-256** `6102b33388baeb97dc0ece4f12cdec5a7ca534566e718a00099bd4ed119cb3ce`
 
 ## 💾 Профили
 
 Поддерживаются профили JSON и коды `LC1-…` с ПК. Для сохранения копий выберите папку в «Документах». Готовые профили включают маршруты «Дверь», «Машина», «Бункер» и «Подвал». GNMP не применяет настройки из этой папки автоматически.
-
-<details>
-<summary>Проверки сборки и SHA-256</summary>
-
-На ПК прошли 15 проверок сенсорного ввода с имитацией Unity, 18 проверок профилей и 6 проверок диагностики и упаковки. Подпись совпадает с Legacy Pocket 1.0.0.
-
-```text
-c75c3dd5cf2790ea8269e55b8e8d97c5a2a3b2f90c6c03d3a1a64ac68239e04d
-```
-
-</details>
 
 ## 💬 Вопросы и ответы
 
 <details>
 <summary><strong>Какой файл скачать с телефона?</strong></summary>
 
-Нажмите кнопку сверху или выберите **Legacy-Pocket-1.1.0-test1.apk** в разделе Assets. Архивы Source code содержат только эту страницу и изображение кнопки.
+Нажмите кнопку сверху или выберите **Legacy-Pocket-1.1.0-test2.apk** в разделе Assets. Архивы Source code содержат только эту страницу и изображение кнопки.
 
 </details>
 
